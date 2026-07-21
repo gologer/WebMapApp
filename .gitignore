@@ -1,7 +1,6 @@
 # ---- Secrets / credentials (NEVER commit) ----
 .env
 .env.*
-!.env.example
 *.pem
 *.key
 
@@ -47,3 +46,6 @@ __pycache__/
 .venv/
 venv/
 env/
+
+# ---- Large GIS sample data (do NOT commit; exceeds GitHub 100MB limit) ----
+Example/
